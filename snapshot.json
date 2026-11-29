@@ -1176,8 +1176,8 @@
         "option3": null,
         "sku": "X000010294010",
         "price": 90.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "52941142819179": {
         "id": 52941142819179,
@@ -3195,7 +3195,7 @@
     "title": "Arc'teryx Gamma Men's Jacket",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-gamma-mens-jacket",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010940-Gamma-Jacket-Black.jpg?v=1793116760",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010940-Gamma-Jacket-Black.jpg?v=1793116760",
     "variants": {
       "53564323955051": {
         "id": 53564323955051,
@@ -3206,7 +3206,7 @@
         "sku": "X000010940002",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 5
+        "inventory_quantity": null
       },
       "53564323987819": {
         "id": 53564323987819,
@@ -3217,7 +3217,7 @@
         "sku": "X000010940003",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 3
+        "inventory_quantity": null
       },
       "53564324020587": {
         "id": 53564324020587,
@@ -3228,7 +3228,7 @@
         "sku": "X000010940004",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 4
+        "inventory_quantity": null
       },
       "53564324053355": {
         "id": 53564324053355,
@@ -3239,7 +3239,7 @@
         "sku": "X000010940005",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 6
+        "inventory_quantity": null
       },
       "53760531005803": {
         "id": 53760531005803,
@@ -3250,7 +3250,7 @@
         "sku": "X000010940009",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "53760531038571": {
         "id": 53760531038571,
@@ -3261,7 +3261,7 @@
         "sku": "X000010940010",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3301,7 +3301,7 @@
     "title": "Arc'teryx Rho Zip Neck Women's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-rho-zip-neck-womens",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010749-Rho-Zip-Neck-Black-Women-s.jpg?v=1790759810",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010749-Rho-Zip-Neck-Black-Women-s.jpg?v=1790759810",
     "variants": {
       "53967317041515": {
         "id": 53967317041515,
@@ -3312,7 +3312,7 @@
         "sku": "X000010535019",
         "price": 120.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3341,7 +3341,7 @@
     "title": "Arc'teryx Grotto Toque",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-grotto-toque",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/S26-X000010067-Grotto-Toque-Alpine-Blue-Blk-Sapp-Front.jpg?v=1790753385",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/S26-X000010067-Grotto-Toque-Alpine-Blue-Blk-Sapp-Front.jpg?v=1790753385",
     "variants": {
       "53966751727979": {
         "id": 53966751727979,
@@ -3352,7 +3352,7 @@
         "sku": "X000010067010",
         "price": 60.0,
         "available": true,
-        "inventory_quantity": null
+        "inventory_quantity": 8
       },
       "53966751760747": {
         "id": 53966751760747,
@@ -3363,7 +3363,7 @@
         "sku": "X000010067012",
         "price": 60.0,
         "available": true,
-        "inventory_quantity": null
+        "inventory_quantity": 6
       },
       "53966751793515": {
         "id": 53966751793515,
@@ -3374,7 +3374,7 @@
         "sku": "X000010067011",
         "price": 60.0,
         "available": true,
-        "inventory_quantity": null
+        "inventory_quantity": 4
       },
       "53966751826283": {
         "id": 53966751826283,
@@ -3385,7 +3385,7 @@
         "sku": "X000010067013",
         "price": 60.0,
         "available": true,
-        "inventory_quantity": null
+        "inventory_quantity": 13
       }
     }
   },
@@ -3394,7 +3394,7 @@
     "title": "Arc'teryx Quintic 16 Backpack",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-quintic-16-backpack",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/unnamed_57.png?v=1791355327",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/unnamed_57.png?v=1791355327",
     "variants": {
       "53904603414891": {
         "id": 53904603414891,
@@ -3405,7 +3405,7 @@
         "sku": "X000010720002",
         "price": 230.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3487,7 +3487,7 @@
     "title": "Arc'teryx Quintic 28 Backpack",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-quintic-28-backpack",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/unnamed_54.png?v=1791355037",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/unnamed_54.png?v=1791355037",
     "variants": {
       "53899417649515": {
         "id": 53899417649515,
@@ -3498,7 +3498,7 @@
         "sku": "X000011434002",
         "price": 250.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3507,7 +3507,7 @@
     "title": "Arc'teryx Cronin Insulated Overshirt Men's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-cronin-insulated-overshirt-mens",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/unnamed_52.png?v=1791354317",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/unnamed_52.png?v=1791354317",
     "variants": {
       "53899417420139": {
         "id": 53899417420139,
@@ -3518,7 +3518,7 @@
         "sku": "X000010971004",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -3633,7 +3633,7 @@
         "sku": "X000010868031",
         "price": 400.0,
         "available": true,
-        "inventory_quantity": 2
+        "inventory_quantity": 1
       },
       "53899416895851": {
         "id": 53899416895851,
@@ -4039,7 +4039,7 @@
         "sku": "X000008253009",
         "price": 300.0,
         "available": true,
-        "inventory_quantity": 2
+        "inventory_quantity": 1
       },
       "53899415716203": {
         "id": 53899415716203,
@@ -4530,8 +4530,8 @@
         "option3": "US",
         "sku": "X000010832008",
         "price": 200.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "53615932146027": {
         "id": 53615932146027,
@@ -13156,8 +13156,8 @@
         "option3": null,
         "sku": "X000010559080",
         "price": 180.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "54259533250923": {
         "id": 54259533250923,
