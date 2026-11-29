@@ -1242,8 +1242,8 @@
         "option3": null,
         "sku": "X000010294011",
         "price": 90.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "53107712459115": {
         "id": 53107712459115,
@@ -3195,7 +3195,7 @@
     "title": "Arc'teryx Gamma Men's Jacket",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-gamma-mens-jacket",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010940-Gamma-Jacket-Black.jpg?v=1793116760",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010940-Gamma-Jacket-Black.jpg?v=1793116760",
     "variants": {
       "53564323955051": {
         "id": 53564323955051,
@@ -3206,7 +3206,7 @@
         "sku": "X000010940002",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": null
+        "inventory_quantity": 5
       },
       "53564323987819": {
         "id": 53564323987819,
@@ -3217,7 +3217,7 @@
         "sku": "X000010940003",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": null
+        "inventory_quantity": 3
       },
       "53564324020587": {
         "id": 53564324020587,
@@ -3228,7 +3228,7 @@
         "sku": "X000010940004",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": null
+        "inventory_quantity": 4
       },
       "53564324053355": {
         "id": 53564324053355,
@@ -3239,7 +3239,7 @@
         "sku": "X000010940005",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": null
+        "inventory_quantity": 6
       },
       "53760531005803": {
         "id": 53760531005803,
@@ -3250,7 +3250,7 @@
         "sku": "X000010940009",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "53760531038571": {
         "id": 53760531038571,
@@ -3261,7 +3261,7 @@
         "sku": "X000010940010",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -3301,7 +3301,7 @@
     "title": "Arc'teryx Rho Zip Neck Women's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-rho-zip-neck-womens",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010749-Rho-Zip-Neck-Black-Women-s.jpg?v=1790759810",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010749-Rho-Zip-Neck-Black-Women-s.jpg?v=1790759810",
     "variants": {
       "53967317041515": {
         "id": 53967317041515,
@@ -3312,7 +3312,7 @@
         "sku": "X000010535019",
         "price": 120.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -3352,7 +3352,7 @@
         "sku": "X000010067010",
         "price": 60.0,
         "available": true,
-        "inventory_quantity": 8
+        "inventory_quantity": 7
       },
       "53966751760747": {
         "id": 53966751760747,
@@ -3394,7 +3394,7 @@
     "title": "Arc'teryx Quintic 16 Backpack",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-quintic-16-backpack",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/unnamed_57.png?v=1791355327",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/unnamed_57.png?v=1791355327",
     "variants": {
       "53904603414891": {
         "id": 53904603414891,
@@ -3405,7 +3405,7 @@
         "sku": "X000010720002",
         "price": 230.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -3487,7 +3487,7 @@
     "title": "Arc'teryx Quintic 28 Backpack",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-quintic-28-backpack",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/unnamed_54.png?v=1791355037",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/unnamed_54.png?v=1791355037",
     "variants": {
       "53899417649515": {
         "id": 53899417649515,
@@ -3498,7 +3498,7 @@
         "sku": "X000011434002",
         "price": 250.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -3732,7 +3732,7 @@
         "sku": "X000010868010",
         "price": 400.0,
         "available": true,
-        "inventory_quantity": 4
+        "inventory_quantity": 3
       },
       "54252254560619": {
         "id": 54252254560619,
@@ -4123,7 +4123,7 @@
         "sku": "X000010657004",
         "price": 500.0,
         "available": true,
-        "inventory_quantity": 7
+        "inventory_quantity": 5
       },
       "53760631439723": {
         "id": 53760631439723,
@@ -4607,8 +4607,8 @@
         "option3": "US",
         "sku": "X000010832062",
         "price": 200.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "54130474353003": {
         "id": 54130474353003,
@@ -4618,8 +4618,8 @@
         "option3": "US",
         "sku": "X000010832063",
         "price": 200.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "54130474385771": {
         "id": 54130474385771,
@@ -5779,8 +5779,8 @@
         "option3": null,
         "sku": "X000010895003",
         "price": 260.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "53564323823979": {
         "id": 53564323823979,
@@ -5802,7 +5802,7 @@
         "sku": "X000010895004",
         "price": 260.0,
         "available": true,
-        "inventory_quantity": 2
+        "inventory_quantity": 1
       },
       "53564323922283": {
         "id": 53564323922283,
@@ -19251,8 +19251,8 @@
         "option3": null,
         "sku": "X000009556012",
         "price": 300.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "51802966589803": {
         "id": 51802966589803,
