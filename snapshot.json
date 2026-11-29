@@ -3363,7 +3363,7 @@
         "sku": "X000010067012",
         "price": 60.0,
         "available": true,
-        "inventory_quantity": 6
+        "inventory_quantity": 5
       },
       "53966751793515": {
         "id": 53966751793515,
@@ -3445,7 +3445,7 @@
         "sku": "X000010942002",
         "price": 1100.0,
         "available": true,
-        "inventory_quantity": 7
+        "inventory_quantity": 6
       },
       "53903681519979": {
         "id": 53903681519979,
@@ -4123,7 +4123,7 @@
         "sku": "X000010657004",
         "price": 500.0,
         "available": true,
-        "inventory_quantity": 5
+        "inventory_quantity": 4
       },
       "53760631439723": {
         "id": 53760631439723,
@@ -8023,8 +8023,8 @@
         "option3": null,
         "sku": "X000010268026",
         "price": 200.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "52941142262123": {
         "id": 52941142262123,
@@ -18989,8 +18989,8 @@
         "option3": null,
         "sku": "X000009559005",
         "price": 199.99,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "51802968228203": {
         "id": 51802968228203,
@@ -19164,7 +19164,7 @@
         "sku": "X000009556003",
         "price": 300.0,
         "available": true,
-        "inventory_quantity": 4
+        "inventory_quantity": 3
       },
       "52194735128939": {
         "id": 52194735128939,
