@@ -2378,7 +2378,7 @@
     "title": "Arc'teryx Cerium Jacket Men's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-cerium-jacket-mens-1",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/Cerium-Jacket-Black_22311728-8b61-4198-888f-4d26d9a76514.jpg?v=1741629561",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/Cerium-Jacket-Black_22311728-8b61-4198-888f-4d26d9a76514.jpg?v=1741629561",
     "variants": {
       "43432728199329": {
         "id": 43432728199329,
@@ -2389,7 +2389,7 @@
         "sku": "X000007467002",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43432728232097": {
         "id": 43432728232097,
@@ -2400,7 +2400,7 @@
         "sku": "X000007467003",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43432728264865": {
         "id": 43432728264865,
@@ -2411,7 +2411,7 @@
         "sku": "X000007467004",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43432728297633": {
         "id": 43432728297633,
@@ -2422,7 +2422,7 @@
         "sku": "X000007467005",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43432728330401": {
         "id": 43432728330401,
@@ -2433,7 +2433,7 @@
         "sku": "X000007467014",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43432728461473": {
         "id": 43432728461473,
@@ -2444,7 +2444,7 @@
         "sku": "X000007467008",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43432728494241": {
         "id": 43432728494241,
@@ -2455,7 +2455,7 @@
         "sku": "X000007467009",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43432728527009": {
         "id": 43432728527009,
@@ -2466,7 +2466,7 @@
         "sku": "X000007467010",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43432728559777": {
         "id": 43432728559777,
@@ -2477,7 +2477,7 @@
         "sku": "X000007467011",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "44629149876385": {
         "id": 44629149876385,
@@ -2488,7 +2488,7 @@
         "sku": "X000007467039",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "44629149909153": {
         "id": 44629149909153,
@@ -2499,7 +2499,7 @@
         "sku": "X000007467040",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "44629149974689": {
         "id": 44629149974689,
@@ -2510,7 +2510,7 @@
         "sku": "X000007467042",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51907471409515": {
         "id": 51907471409515,
@@ -2521,7 +2521,7 @@
         "sku": "X000007467088",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51882411557227": {
         "id": 51882411557227,
@@ -2532,7 +2532,7 @@
         "sku": "X000007467-BLKX-L",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51882411589995": {
         "id": 51882411589995,
@@ -2543,7 +2543,7 @@
         "sku": "X000007467-BLKXL-XL",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51938059223403": {
         "id": 51938059223403,
@@ -2554,7 +2554,7 @@
         "sku": "X000007467058",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51938059256171": {
         "id": 51938059256171,
@@ -2565,7 +2565,7 @@
         "sku": "X000007467059",
         "price": 380.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -2574,7 +2574,7 @@
     "title": "Arc'teryx Gamma MX Hoody Men's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-gamma-mx-hoody-mens",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/products/Gamma-MX-Hoody-Solitude.jpg?v=1710359231",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/products/Gamma-MX-Hoody-Solitude.jpg?v=1710359231",
     "variants": {
       "43745868578977": {
         "id": 43745868578977,
@@ -2585,7 +2585,7 @@
         "sku": "X000006375100",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43745868546209": {
         "id": 43745868546209,
@@ -2596,7 +2596,7 @@
         "sku": "X000006375101",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43745868480673": {
         "id": 43745868480673,
@@ -2607,7 +2607,7 @@
         "sku": "X000006375102",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43745868382369": {
         "id": 43745868382369,
@@ -2618,7 +2618,7 @@
         "sku": "X000006375103",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43905053065377": {
         "id": 43905053065377,
@@ -2629,7 +2629,7 @@
         "sku": "X000006375097",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3087,7 +3087,7 @@
     "title": "Arc'teryx AR-395a Men's Harness",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-ar-395a-mens-harness",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/S26-X000010388-AR-395a-Harness-Forage-Mantis-Front.jpg?v=1772135969",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/S26-X000010388-AR-395a-Harness-Forage-Mantis-Front.jpg?v=1772135969",
     "variants": {
       "52941143572843": {
         "id": 52941143572843,
@@ -3098,7 +3098,7 @@
         "sku": "X000010388013",
         "price": 160.0,
         "available": true,
-        "inventory_quantity": 3
+        "inventory_quantity": null
       },
       "52941143540075": {
         "id": 52941143540075,
@@ -3109,7 +3109,7 @@
         "sku": "X000010388012",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941143605611": {
         "id": 52941143605611,
@@ -3120,7 +3120,7 @@
         "sku": "X000010388014",
         "price": 160.0,
         "available": true,
-        "inventory_quantity": 2
+        "inventory_quantity": null
       },
       "52941143638379": {
         "id": 52941143638379,
@@ -3131,7 +3131,7 @@
         "sku": "X000010388015",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120350059": {
         "id": 54262120350059,
@@ -3142,7 +3142,7 @@
         "sku": "X000004883026",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120382827": {
         "id": 54262120382827,
@@ -3153,7 +3153,7 @@
         "sku": "X000004883027",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120415595": {
         "id": 54262120415595,
@@ -3164,7 +3164,7 @@
         "sku": "X000004883028",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120448363": {
         "id": 54262120448363,
@@ -3175,7 +3175,7 @@
         "sku": "X000004883029",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120481131": {
         "id": 54262120481131,
@@ -3186,7 +3186,7 @@
         "sku": "X000004883030",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3195,7 +3195,7 @@
     "title": "Arc'teryx Gamma Men's Jacket",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-gamma-mens-jacket",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010940-Gamma-Jacket-Black.jpg?v=1793116760",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010940-Gamma-Jacket-Black.jpg?v=1793116760",
     "variants": {
       "53564323955051": {
         "id": 53564323955051,
@@ -3206,7 +3206,7 @@
         "sku": "X000010940002",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 5
+        "inventory_quantity": null
       },
       "53564323987819": {
         "id": 53564323987819,
@@ -3217,7 +3217,7 @@
         "sku": "X000010940003",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 3
+        "inventory_quantity": null
       },
       "53564324020587": {
         "id": 53564324020587,
@@ -3228,7 +3228,7 @@
         "sku": "X000010940004",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 4
+        "inventory_quantity": null
       },
       "53564324053355": {
         "id": 53564324053355,
@@ -3239,7 +3239,7 @@
         "sku": "X000010940005",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 6
+        "inventory_quantity": null
       },
       "53760531005803": {
         "id": 53760531005803,
@@ -3250,7 +3250,7 @@
         "sku": "X000010940009",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "53760531038571": {
         "id": 53760531038571,
@@ -3261,7 +3261,7 @@
         "sku": "X000010940010",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3687,8 +3687,8 @@
         "option3": null,
         "sku": "X000010868017",
         "price": 400.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "54252254429547": {
         "id": 54252254429547,
@@ -9535,7 +9535,7 @@
         "sku": "X000010397116",
         "price": 200.0,
         "available": true,
-        "inventory_quantity": 2
+        "inventory_quantity": 1
       },
       "54130805473643": {
         "id": 54130805473643,
@@ -15011,8 +15011,8 @@
         "option3": null,
         "sku": "X000010516009",
         "price": 400.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "52253086712171": {
         "id": 52253086712171,
