@@ -3394,7 +3394,7 @@
     "title": "Arc'teryx Quintic 16 Backpack",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-quintic-16-backpack",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/unnamed_57.png?v=1791355327",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/unnamed_57.png?v=1791355327",
     "variants": {
       "53904603414891": {
         "id": 53904603414891,
@@ -3405,7 +3405,7 @@
         "sku": "X000010720002",
         "price": 230.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3507,7 +3507,7 @@
     "title": "Arc'teryx Cronin Insulated Overshirt Men's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-cronin-insulated-overshirt-mens",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/unnamed_52.png?v=1791354317",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/unnamed_52.png?v=1791354317",
     "variants": {
       "53899417420139": {
         "id": 53899417420139,
@@ -3518,7 +3518,7 @@
         "sku": "X000010971004",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
