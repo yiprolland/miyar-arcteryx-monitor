@@ -3352,7 +3352,7 @@
         "sku": "X000010067010",
         "price": 60.0,
         "available": true,
-        "inventory_quantity": 3
+        "inventory_quantity": 4
       },
       "53966751760747": {
         "id": 53966751760747,
@@ -3888,8 +3888,8 @@
         "option3": null,
         "sku": "X000009901003",
         "price": 300.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "53899416240491": {
         "id": 53899416240491,
@@ -4165,7 +4165,7 @@
     "title": "Arc'teryx Beta SL Men's Jacket",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-beta-sl-mens-jacket",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010854-Beta-SL-Jacket-Black-Front-View_6f0e43f9-3bea-4c3a-a740-5a8787d85424.jpg?v=1787565190",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010854-Beta-SL-Jacket-Black-Front-View_6f0e43f9-3bea-4c3a-a740-5a8787d85424.jpg?v=1787565190",
     "variants": {
       "53742516732267": {
         "id": 53742516732267,
@@ -4176,7 +4176,7 @@
         "sku": "X000010854003",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "53742516699499": {
         "id": 53742516699499,
@@ -4187,7 +4187,7 @@
         "sku": "X000010854002",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "53742516765035": {
         "id": 53742516765035,
@@ -4198,7 +4198,7 @@
         "sku": "X000010854004",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "53742516797803": {
         "id": 53742516797803,
@@ -4209,7 +4209,7 @@
         "sku": "X000010854005",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "53742516830571": {
         "id": 53742516830571,
@@ -4220,7 +4220,7 @@
         "sku": "X000010854026",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "53742516863339": {
         "id": 53742516863339,
@@ -4231,7 +4231,7 @@
         "sku": "X000010854027",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "53760444203371": {
         "id": 53760444203371,
@@ -4242,7 +4242,7 @@
         "sku": "X000010854015",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "53760444236139": {
         "id": 53760444236139,
@@ -4253,7 +4253,7 @@
         "sku": "X000010854016",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "54481095557483": {
         "id": 54481095557483,
@@ -4264,7 +4264,7 @@
         "sku": "X000010854014",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "54481095590251": {
         "id": 54481095590251,
@@ -4275,7 +4275,7 @@
         "sku": "X000010854017",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -5985,7 +5985,7 @@
         "sku": "X000010727004",
         "price": 180.0,
         "available": true,
-        "inventory_quantity": 9
+        "inventory_quantity": 8
       },
       "53564323397995": {
         "id": 53564323397995,
@@ -13146,7 +13146,7 @@
         "sku": "X000010735011",
         "price": 180.0,
         "available": true,
-        "inventory_quantity": 7
+        "inventory_quantity": 1
       },
       "53899414012267": {
         "id": 53899414012267,
@@ -13157,7 +13157,7 @@
         "sku": "X000010735012",
         "price": 180.0,
         "available": true,
-        "inventory_quantity": 6
+        "inventory_quantity": 4
       },
       "53967344107883": {
         "id": 53967344107883,
@@ -14677,7 +14677,7 @@
         "sku": "X000008446040",
         "price": 200.0,
         "available": true,
-        "inventory_quantity": 2
+        "inventory_quantity": 1
       },
       "52375725375851": {
         "id": 52375725375851,
@@ -14817,8 +14817,8 @@
         "option3": null,
         "sku": "X000010579017",
         "price": 380.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "52395050533227": {
         "id": 52395050533227,
@@ -20414,7 +20414,7 @@
         "sku": "X000009452180",
         "price": 300.0,
         "available": true,
-        "inventory_quantity": 12
+        "inventory_quantity": 11
       },
       "53899411784043": {
         "id": 53899411784043,
@@ -20468,8 +20468,8 @@
         "option3": null,
         "sku": "X000009452265",
         "price": 300.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "53966263124331": {
         "id": 53966263124331,
