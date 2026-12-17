@@ -1766,7 +1766,7 @@
     "title": "Arc'teryx Cerium Hoody Women's - Closeout",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-cerium-hoody-womens-closeout-1",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/F23-X000007162-Cerium-Hoody-Glissade-Women-s.jpg?v=1728394801",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/F23-X000007162-Cerium-Hoody-Glissade-Women-s.jpg?v=1728394801",
     "variants": {
       "51657293693291": {
         "id": 51657293693291,
@@ -1777,7 +1777,7 @@
         "sku": "X000007162041",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -1786,7 +1786,7 @@
     "title": "Arc'teryx Men's Beta Pant",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-mens-beta-pant",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/S25-X000009569-Beta-Pant-Black-Front-View.jpg?v=1765804454",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/S25-X000009569-Beta-Pant-Black-Front-View.jpg?v=1765804454",
     "variants": {
       "51995988558187": {
         "id": 51995988558187,
@@ -1797,7 +1797,7 @@
         "sku": "X000009569011",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "51995988590955": {
         "id": 51995988590955,
@@ -1808,7 +1808,7 @@
         "sku": "X000009569010",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "51995988623723": {
         "id": 51995988623723,
@@ -1819,7 +1819,7 @@
         "sku": "X000009569004",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "51995988656491": {
         "id": 51995988656491,
@@ -1830,7 +1830,7 @@
         "sku": "X000009569003",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "51995988689259": {
         "id": 51995988689259,
@@ -1841,7 +1841,7 @@
         "sku": "X000009569002",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "51995988722027": {
         "id": 51995988722027,
@@ -1852,7 +1852,7 @@
         "sku": "X000009569009",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "51995988754795": {
         "id": 51995988754795,
@@ -1863,7 +1863,7 @@
         "sku": "X000009569012",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52674592932203": {
         "id": 52674592932203,
@@ -1874,7 +1874,7 @@
         "sku": "X000009569022",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -4274,6 +4274,39 @@
         "price": 350.0,
         "available": false,
         "inventory_quantity": 0
+      },
+      "54938853474667": {
+        "id": 54938853474667,
+        "title": "Auren / S",
+        "option1": "Auren",
+        "option2": "S",
+        "option3": null,
+        "sku": "X000009853060",
+        "price": 350.0,
+        "available": false,
+        "inventory_quantity": 0
+      },
+      "54938853507435": {
+        "id": 54938853507435,
+        "title": "Auren / M",
+        "option1": "Auren",
+        "option2": "M",
+        "option3": null,
+        "sku": "X000009853061",
+        "price": 350.0,
+        "available": false,
+        "inventory_quantity": 0
+      },
+      "54938853540203": {
+        "id": 54938853540203,
+        "title": "Auren / L",
+        "option1": "Auren",
+        "option2": "L",
+        "option3": null,
+        "sku": "X000009853062",
+        "price": 350.0,
+        "available": false,
+        "inventory_quantity": 0
       }
     }
   },
@@ -4613,6 +4646,28 @@
         "option2": "S",
         "option3": null,
         "sku": "X000010546010",
+        "price": 450.0,
+        "available": false,
+        "inventory_quantity": 0
+      },
+      "54938853212523": {
+        "id": 54938853212523,
+        "title": "Black II / XS",
+        "option1": "Black II",
+        "option2": "XS",
+        "option3": null,
+        "sku": "X000010546009",
+        "price": 450.0,
+        "available": false,
+        "inventory_quantity": 0
+      },
+      "54938853245291": {
+        "id": 54938853245291,
+        "title": "Black II / L",
+        "option1": "Black II",
+        "option2": "L",
+        "option3": null,
+        "sku": "X000010546012",
         "price": 450.0,
         "available": false,
         "inventory_quantity": 0
@@ -12292,6 +12347,28 @@
         "option2": "L",
         "option3": null,
         "sku": "X000010554075",
+        "price": 400.0,
+        "available": false,
+        "inventory_quantity": 0
+      },
+      "54938853310827": {
+        "id": 54938853310827,
+        "title": "Snowdrift / S",
+        "option1": "Snowdrift",
+        "option2": "S",
+        "option3": null,
+        "sku": "X000010554136",
+        "price": 400.0,
+        "available": false,
+        "inventory_quantity": 0
+      },
+      "54938853343595": {
+        "id": 54938853343595,
+        "title": "Snowdrift / M",
+        "option1": "Snowdrift",
+        "option2": "M",
+        "option3": null,
+        "sku": "X000010554137",
         "price": 400.0,
         "available": false,
         "inventory_quantity": 0
