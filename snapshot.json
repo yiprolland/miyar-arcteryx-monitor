@@ -1416,7 +1416,7 @@
     "title": "Arc'teryx Beta AR Pant Men's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-beta-ar-pant-mens",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/products/Screenshot2023-01-15011059_8c9ee613-30a7-4cb3-8a17-88eb4997e63a.png?v=1684947411",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/products/Screenshot2023-01-15011059_8c9ee613-30a7-4cb3-8a17-88eb4997e63a.png?v=1684947411",
     "variants": {
       "43037511844001": {
         "id": 43037511844001,
@@ -1427,7 +1427,7 @@
         "sku": "X000007191024",
         "price": 550.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -2430,7 +2430,7 @@
     "title": "Arc'teryx Cerium Hoody Women's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-cerium-hoody-womens",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/S24-X000009288-Cerium-Hoody-Amaranthus-Women-s-Front-View_998170c3-6c31-4d96-a429-7fe134c07a6b.jpg?v=1726779303",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/S24-X000009288-Cerium-Hoody-Amaranthus-Women-s-Front-View_998170c3-6c31-4d96-a429-7fe134c07a6b.jpg?v=1726779303",
     "variants": {
       "44629151121569": {
         "id": 44629151121569,
@@ -2441,7 +2441,7 @@
         "sku": "X000009288051",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43810924331169": {
         "id": 43810924331169,
@@ -2452,7 +2452,7 @@
         "sku": "X000009288009",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "44530369298593": {
         "id": 44530369298593,
@@ -2463,7 +2463,7 @@
         "sku": "X000009288017",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "44530369331361": {
         "id": 44530369331361,
@@ -2474,7 +2474,7 @@
         "sku": "X000009288018",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "44530369364129": {
         "id": 44530369364129,
@@ -2485,7 +2485,7 @@
         "sku": "X000009288019",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3562,7 +3562,7 @@
     "title": "Arc'teryx AR-395a Men's Harness",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-ar-395a-mens-harness",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/S26-X000010388-AR-395a-Harness-Forage-Mantis-Front.jpg?v=1772135969",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/S26-X000010388-AR-395a-Harness-Forage-Mantis-Front.jpg?v=1772135969",
     "variants": {
       "52941143572843": {
         "id": 52941143572843,
@@ -3573,7 +3573,7 @@
         "sku": "X000010388013",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941143540075": {
         "id": 52941143540075,
@@ -3584,7 +3584,7 @@
         "sku": "X000010388012",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941143605611": {
         "id": 52941143605611,
@@ -3595,7 +3595,7 @@
         "sku": "X000010388014",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941143638379": {
         "id": 52941143638379,
@@ -3606,7 +3606,7 @@
         "sku": "X000010388015",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120350059": {
         "id": 54262120350059,
@@ -3617,7 +3617,7 @@
         "sku": "X000004883026",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120382827": {
         "id": 54262120382827,
@@ -3628,7 +3628,7 @@
         "sku": "X000004883027",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120415595": {
         "id": 54262120415595,
@@ -3639,7 +3639,7 @@
         "sku": "X000004883028",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120448363": {
         "id": 54262120448363,
@@ -3650,7 +3650,7 @@
         "sku": "X000004883029",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "54262120481131": {
         "id": 54262120481131,
@@ -3661,7 +3661,7 @@
         "sku": "X000004883030",
         "price": 160.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
