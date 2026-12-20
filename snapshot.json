@@ -1416,7 +1416,7 @@
     "title": "Arc'teryx Beta AR Pant Men's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-beta-ar-pant-mens",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/products/Screenshot2023-01-15011059_8c9ee613-30a7-4cb3-8a17-88eb4997e63a.png?v=1684947411",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/products/Screenshot2023-01-15011059_8c9ee613-30a7-4cb3-8a17-88eb4997e63a.png?v=1684947411",
     "variants": {
       "43037511844001": {
         "id": 43037511844001,
@@ -1427,7 +1427,7 @@
         "sku": "X000007191024",
         "price": 550.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -1588,7 +1588,7 @@
     "title": "Arc'teryx Squamish Hoody Women's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-squamish-hoody-womens",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/Squamish-Hoody-W-Black.jpg?v=1715166579",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/Squamish-Hoody-W-Black.jpg?v=1715166579",
     "variants": {
       "42523625521313": {
         "id": 42523625521313,
@@ -1599,7 +1599,7 @@
         "sku": "X000006946004",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "42523625554081": {
         "id": 42523625554081,
@@ -1610,7 +1610,7 @@
         "sku": "X000006946007",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "42523625586849": {
         "id": 42523625586849,
@@ -1621,7 +1621,7 @@
         "sku": "X000006946002",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "42523625619617": {
         "id": 42523625619617,
@@ -1632,7 +1632,7 @@
         "sku": "X000006946001",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -16663,7 +16663,7 @@
     "title": "Arc'teryx Women's Gamma Pant",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-womens-gamma-pant",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/S25-X000010033-Gamma-Pant-Black-Women-s-Front-View.jpg?v=1773938983",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/S25-X000010033-Gamma-Pant-Black-Women-s-Front-View.jpg?v=1773938983",
     "variants": {
       "52941138821483": {
         "id": 52941138821483,
@@ -16674,7 +16674,7 @@
         "sku": "X000010033011",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941138788715": {
         "id": 52941138788715,
@@ -16685,7 +16685,7 @@
         "sku": "X000010033010",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941138854251": {
         "id": 52941138854251,
@@ -16696,7 +16696,7 @@
         "sku": "X000010033012",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941138887019": {
         "id": 52941138887019,
@@ -16707,7 +16707,7 @@
         "sku": "X000010033013",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941138919787": {
         "id": 52941138919787,
@@ -16718,7 +16718,7 @@
         "sku": "X000010033147",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941138952555": {
         "id": 52941138952555,
@@ -16729,7 +16729,7 @@
         "sku": "X000010033148",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941138985323": {
         "id": 52941138985323,
@@ -16740,7 +16740,7 @@
         "sku": "X000010033155",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941139018091": {
         "id": 52941139018091,
@@ -16751,7 +16751,7 @@
         "sku": "X000010033149",
         "price": 200.0,
         "available": true,
-        "inventory_quantity": 1
+        "inventory_quantity": null
       },
       "52941139050859": {
         "id": 52941139050859,
@@ -16762,7 +16762,7 @@
         "sku": "X000010033156",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52941139083627": {
         "id": 52941139083627,
@@ -16773,7 +16773,7 @@
         "sku": "X000010033157",
         "price": 200.0,
         "available": true,
-        "inventory_quantity": 1
+        "inventory_quantity": null
       },
       "53019477082475": {
         "id": 53019477082475,
@@ -16784,7 +16784,7 @@
         "sku": "X000010033179",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "53019477115243": {
         "id": 53019477115243,
@@ -16795,7 +16795,7 @@
         "sku": "X000010033180",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "53019477148011": {
         "id": 53019477148011,
@@ -16806,7 +16806,7 @@
         "sku": "X000010033181",
         "price": 200.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
