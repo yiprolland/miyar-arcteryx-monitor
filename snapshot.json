@@ -2430,7 +2430,7 @@
     "title": "Arc'teryx Cerium Hoody Women's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-cerium-hoody-womens",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/S24-X000009288-Cerium-Hoody-Amaranthus-Women-s-Front-View_998170c3-6c31-4d96-a429-7fe134c07a6b.jpg?v=1726779303",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/S24-X000009288-Cerium-Hoody-Amaranthus-Women-s-Front-View_998170c3-6c31-4d96-a429-7fe134c07a6b.jpg?v=1726779303",
     "variants": {
       "44629151121569": {
         "id": 44629151121569,
@@ -2441,7 +2441,7 @@
         "sku": "X000009288051",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43810924331169": {
         "id": 43810924331169,
@@ -2452,7 +2452,7 @@
         "sku": "X000009288009",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "44530369298593": {
         "id": 44530369298593,
@@ -2463,7 +2463,7 @@
         "sku": "X000009288017",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "44530369331361": {
         "id": 44530369331361,
@@ -2474,7 +2474,7 @@
         "sku": "X000009288018",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "44530369364129": {
         "id": 44530369364129,
@@ -2485,7 +2485,7 @@
         "sku": "X000009288019",
         "price": 400.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -3670,7 +3670,7 @@
     "title": "Arc'teryx Gamma Men's Jacket",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-gamma-mens-jacket",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010940-Gamma-Jacket-Black.jpg?v=1793116760",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/F26-X000010940-Gamma-Jacket-Black.jpg?v=1793116760",
     "variants": {
       "53564323955051": {
         "id": 53564323955051,
@@ -3681,7 +3681,7 @@
         "sku": "X000010940002",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "53564323987819": {
         "id": 53564323987819,
@@ -3692,7 +3692,7 @@
         "sku": "X000010940003",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "53564324020587": {
         "id": 53564324020587,
@@ -3703,7 +3703,7 @@
         "sku": "X000010940004",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 2
+        "inventory_quantity": null
       },
       "53564324053355": {
         "id": 53564324053355,
@@ -3714,7 +3714,7 @@
         "sku": "X000010940005",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 4
+        "inventory_quantity": null
       },
       "53760531005803": {
         "id": 53760531005803,
@@ -3725,7 +3725,7 @@
         "sku": "X000010940009",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "53760531038571": {
         "id": 53760531038571,
@@ -3736,7 +3736,7 @@
         "sku": "X000010940010",
         "price": 280.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -6331,8 +6331,8 @@
         "option3": null,
         "sku": "X000010895004",
         "price": 260.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "53564323922283": {
         "id": 53564323922283,
@@ -21032,7 +21032,7 @@
         "sku": "X000009452180",
         "price": 300.0,
         "available": true,
-        "inventory_quantity": 8
+        "inventory_quantity": 7
       },
       "53899411784043": {
         "id": 53899411784043,
