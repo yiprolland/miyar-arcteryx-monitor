@@ -3860,7 +3860,7 @@
         "sku": "X000010067013",
         "price": 60.0,
         "available": true,
-        "inventory_quantity": 6
+        "inventory_quantity": 5
       }
     }
   },
@@ -6514,8 +6514,8 @@
         "option3": null,
         "sku": "X000010727004",
         "price": 180.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "53564323397995": {
         "id": 53564323397995,
