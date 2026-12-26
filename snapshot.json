@@ -2494,7 +2494,7 @@
     "title": "Arc'teryx Alpha SV Men's Jacket",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-alpha-sv-mens-jacket",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/F23-X000007319-Alpha-SV-Jacket-Bordeaux-Front-View.jpg?v=1729014448",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/F23-X000007319-Alpha-SV-Jacket-Bordeaux-Front-View.jpg?v=1729014448",
     "variants": {
       "43238157123745": {
         "id": 43238157123745,
@@ -2505,7 +2505,7 @@
         "sku": "X000007319002",
         "price": 900.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "43238157222049": {
         "id": 43238157222049,
@@ -2516,7 +2516,7 @@
         "sku": "X000007319005",
         "price": 900.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51668066664811": {
         "id": 51668066664811,
@@ -2527,7 +2527,7 @@
         "sku": "X000007319003",
         "price": 900.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51668066697579": {
         "id": 51668066697579,
@@ -2538,7 +2538,7 @@
         "sku": "X000007319004",
         "price": 900.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
