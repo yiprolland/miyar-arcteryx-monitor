@@ -1416,7 +1416,7 @@
     "title": "[Arc'teryx Beta AR Pant Men's]",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-beta-ar-pant-mens-2022",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/products/Beta-AR-Pant-Cloud.jpg?v=1672667336",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/products/Beta-AR-Pant-Cloud.jpg?v=1672667336",
     "variants": {
       "42803906543777": {
         "id": 42803906543777,
@@ -1427,7 +1427,7 @@
         "sku": "X000005104043",
         "price": 499.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -1436,7 +1436,7 @@
     "title": "Arc'teryx Beta AR Pant Men's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-beta-ar-pant-mens",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/products/Screenshot2023-01-15011059_8c9ee613-30a7-4cb3-8a17-88eb4997e63a.png?v=1684947411",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/products/Screenshot2023-01-15011059_8c9ee613-30a7-4cb3-8a17-88eb4997e63a.png?v=1684947411",
     "variants": {
       "43037511844001": {
         "id": 43037511844001,
@@ -1447,7 +1447,7 @@
         "sku": "X000007191024",
         "price": 550.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -2863,8 +2863,8 @@
         "option3": null,
         "sku": "X000007487117",
         "price": 300.0,
-        "available": false,
-        "inventory_quantity": 0
+        "available": true,
+        "inventory_quantity": 1
       }
     }
   },
@@ -3723,7 +3723,7 @@
         "sku": "X000010940004",
         "price": 280.0,
         "available": true,
-        "inventory_quantity": 2
+        "inventory_quantity": 1
       },
       "53564324053355": {
         "id": 53564324053355,
@@ -4248,8 +4248,8 @@
         "option3": null,
         "sku": "X000010868012",
         "price": 400.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "54252254626155": {
         "id": 54252254626155,
@@ -12490,8 +12490,8 @@
         "option3": null,
         "sku": "X000010554033",
         "price": 400.0,
-        "available": false,
-        "inventory_quantity": 0
+        "available": true,
+        "inventory_quantity": 1
       },
       "52525616038251": {
         "id": 52525616038251,
@@ -13166,8 +13166,8 @@
         "option3": null,
         "sku": "X000009902048",
         "price": 350.0,
-        "available": false,
-        "inventory_quantity": 0
+        "available": true,
+        "inventory_quantity": 1
       }
     }
   },
@@ -15966,8 +15966,8 @@
         "option3": null,
         "sku": "X000010511003",
         "price": 400.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "52196402168171": {
         "id": 52196402168171,
