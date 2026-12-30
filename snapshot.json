@@ -15010,8 +15010,8 @@
         "option3": null,
         "sku": "X000009905070",
         "price": 300.0,
-        "available": true,
-        "inventory_quantity": 1
+        "available": false,
+        "inventory_quantity": 0
       },
       "53271570776427": {
         "id": 53271570776427,
