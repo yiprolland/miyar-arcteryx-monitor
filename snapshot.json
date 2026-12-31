@@ -1416,7 +1416,7 @@
     "title": "[Arc'teryx Beta AR Pant Men's]",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-beta-ar-pant-mens-2022",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/products/Beta-AR-Pant-Cloud.jpg?v=1672667336",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/products/Beta-AR-Pant-Cloud.jpg?v=1672667336",
     "variants": {
       "42803906543777": {
         "id": 42803906543777,
@@ -1427,7 +1427,7 @@
         "sku": "X000005104043",
         "price": 499.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -6590,7 +6590,7 @@
         "sku": "X000010727056",
         "price": 180.0,
         "available": true,
-        "inventory_quantity": 7
+        "inventory_quantity": 6
       },
       "53564323529067": {
         "id": 53564323529067,
