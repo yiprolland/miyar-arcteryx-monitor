@@ -1758,7 +1758,7 @@
     "title": "Arc'teryx Covert Cardigan Women's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-covert-cardigan-womens",
-    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/unnamed_2_aa38ab74-8396-4957-a7d8-147b505eb482.png?v=1756829787",
+    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/unnamed_2_aa38ab74-8396-4957-a7d8-147b505eb482.png?v=1756829787",
     "variants": {
       "43097162252449": {
         "id": 43097162252449,
@@ -1769,7 +1769,7 @@
         "sku": "X000005715109",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "43097162317985": {
         "id": 43097162317985,
@@ -1780,7 +1780,7 @@
         "sku": "X000005715111",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "43745852883105": {
         "id": 43745852883105,
@@ -1791,7 +1791,7 @@
         "sku": "X000005715013",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "43431191707809": {
         "id": 43431191707809,
@@ -1802,7 +1802,7 @@
         "sku": "X000005715011",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "43431191740577": {
         "id": 43431191740577,
@@ -1813,7 +1813,7 @@
         "sku": "X000005715014",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "43745852915873": {
         "id": 43745852915873,
@@ -1824,7 +1824,7 @@
         "sku": "X000005715009",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52222678630763": {
         "id": 52222678630763,
@@ -1835,7 +1835,7 @@
         "sku": "X000005715012",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52012719604075": {
         "id": 52012719604075,
@@ -1846,7 +1846,7 @@
         "sku": "X000005715242",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52012719636843": {
         "id": 52012719636843,
@@ -1857,7 +1857,7 @@
         "sku": "X000005715244",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52040021442923": {
         "id": 52040021442923,
@@ -1868,7 +1868,7 @@
         "sku": "X000005715171",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52040021475691": {
         "id": 52040021475691,
@@ -1879,7 +1879,7 @@
         "sku": "X000005715173",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52111605694827": {
         "id": 52111605694827,
@@ -1890,7 +1890,7 @@
         "sku": "X000005715172",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52347523498347": {
         "id": 52347523498347,
@@ -1901,7 +1901,7 @@
         "sku": "X000005715150",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52347523531115": {
         "id": 52347523531115,
@@ -1912,7 +1912,7 @@
         "sku": "X000005715151",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       },
       "52347523563883": {
         "id": 52347523563883,
@@ -1923,7 +1923,7 @@
         "sku": "X000005715152",
         "price": 180.0,
         "available": false,
-        "inventory_quantity": null
+        "inventory_quantity": 0
       }
     }
   },
@@ -2016,7 +2016,7 @@
     "title": "Arc'teryx Men's Beta Pant",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-mens-beta-pant",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/S25-X000009569-Beta-Pant-Black-Front-View.jpg?v=1765804454",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/S25-X000009569-Beta-Pant-Black-Front-View.jpg?v=1765804454",
     "variants": {
       "51995988558187": {
         "id": 51995988558187,
@@ -2027,7 +2027,7 @@
         "sku": "X000009569011",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51995988590955": {
         "id": 51995988590955,
@@ -2038,7 +2038,7 @@
         "sku": "X000009569010",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51995988623723": {
         "id": 51995988623723,
@@ -2049,7 +2049,7 @@
         "sku": "X000009569004",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51995988656491": {
         "id": 51995988656491,
@@ -2060,7 +2060,7 @@
         "sku": "X000009569003",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51995988689259": {
         "id": 51995988689259,
@@ -2071,7 +2071,7 @@
         "sku": "X000009569002",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51995988722027": {
         "id": 51995988722027,
@@ -2082,7 +2082,7 @@
         "sku": "X000009569009",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51995988754795": {
         "id": 51995988754795,
@@ -2093,7 +2093,7 @@
         "sku": "X000009569012",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "52674592932203": {
         "id": 52674592932203,
@@ -2104,7 +2104,7 @@
         "sku": "X000009569022",
         "price": 300.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
@@ -2408,7 +2408,7 @@
     "title": "Arc'teryx Beta SL Jacket Women's",
     "vendor": "Arc'teryx",
     "url": "https://store.miyaradventures.com/products/arcteryx-beta-sl-jacket-womens",
-    "image": "//cdn.shopify.com/s/files/1/1531/7977/files/S25-X000009674-Beta-SL-Jacket-Twilight-Trail-Women-s-Front-View.jpg?v=1741718812",
+    "image": "https://cdn.shopify.com/s/files/1/1531/7977/files/S25-X000009674-Beta-SL-Jacket-Twilight-Trail-Women-s-Front-View.jpg?v=1741718812",
     "variants": {
       "51940441784683": {
         "id": 51940441784683,
@@ -2419,7 +2419,7 @@
         "sku": "X000009674073",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51940441817451": {
         "id": 51940441817451,
@@ -2430,7 +2430,7 @@
         "sku": "X000009674074",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       },
       "51973066326379": {
         "id": 51973066326379,
@@ -2441,7 +2441,7 @@
         "sku": "X000009674075",
         "price": 500.0,
         "available": false,
-        "inventory_quantity": 0
+        "inventory_quantity": null
       }
     }
   },
